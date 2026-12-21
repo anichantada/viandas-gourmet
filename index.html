@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viandas gourmet | Anita Chantada Gastronomía</title>
+<meta name="description" content="Elegí cuántas personas comen y sus restricciones o preferencias, y mirá un menú de lunes a viernes con su precio.">
+<meta property="og:title" content="Viandas gourmet | Anita Chantada Gastronomía">
+<meta property="og:description" content="Elegí cuántas personas comen y sus restricciones o preferencias, y mirá un menú de lunes a viernes con su precio.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#16335B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316335B'/%3E%3Cpath d='M47 23a18 18 0 1 0 0 18' fill='none' stroke='%23FBF1CF' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--crema:#FBF1CF;--oscuro:#16335B;--acento:#B8400F;--gris:color-mix(in srgb,var(--oscuro) 74%,var(--crema));--suave:color-mix(in srgb,var(--crema) 82%,var(--oscuro))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--crema);color:var(--oscuro);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.08;margin:0}
+p{margin:0}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,20px)}
+header{background:var(--oscuro);color:var(--crema);overflow:hidden}
+header .in{position:relative;padding-block:26px 44px}
+header svg{position:absolute;right:max(5vw,20px);top:-46px;width:min(330px,46vw);fill:none;stroke:var(--crema);stroke-width:.8}
+.marca{font:600 18px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.marca span{color:var(--suave);font-weight:500}
+h1{font-size:clamp(34px,5.4vw,52px);margin-top:54px;max-width:12em;position:relative}
+header p.sub{margin-top:14px;color:var(--suave);max-width:33em;position:relative}
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);padding-block:44px 72px;align-items:start}
+fieldset{border:0;padding:0;margin:0 0 36px}
+legend,h2{font:600 22px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;padding:0;margin-bottom:14px}
+.ayuda{color:var(--gris);font-size:15px;margin:-8px 0 14px}
+button,label{cursor:pointer}
+button{font:inherit;color:inherit}
+:focus-visible,label:has(:focus-visible){outline:3px solid var(--acento);outline-offset:2px}
+.paso{display:flex;align-items:center;gap:18px}
+.paso button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--oscuro);background:none;font-size:26px;line-height:1}
+.paso button:disabled{opacity:.3;cursor:default}
+.paso output{font:600 46px/1 "Inter Tight",Inter,sans-serif;min-width:1.3em;text-align:center;font-variant-numeric:tabular-nums}
+.op{position:relative}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.planes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.planes .op{border:1.5px solid var(--oscuro);padding:14px 16px}
+.planes b{display:block;font:600 19px "Inter Tight",Inter,sans-serif}
+.planes small{font-size:14px;color:var(--gris)}
+.op:has(:checked){background:var(--oscuro);color:var(--crema);border-color:var(--oscuro)}
+.op:has(:checked) small{color:var(--suave)}
+h3{font-size:15px;letter-spacing:0;color:var(--gris);margin:18px 0 10px;font-family:Inter,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .op{border:1.5px solid var(--oscuro);border-radius:99px;padding:0 17px;min-height:44px;display:flex;align-items:center;font-weight:500}
+.link{background:none;border:0;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-weight:500}
+.cab{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap}
+.cab h2{font-size:30px;margin:0}
+#para{color:var(--gris);margin:2px 0 16px}
+ol{list-style:none;margin:0;padding:0;border-bottom:1.5px solid var(--oscuro)}
+li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:4px 16px;border-top:1.5px solid var(--oscuro);padding:15px 0}
+li b{color:var(--acento);font:600 17px/1.45 "Inter Tight",Inter,sans-serif}
+li p{font-size:17px;line-height:1.4}
+li small{display:block;color:var(--gris);font-size:14px;margin-top:3px}
+.falta p{font-style:italic}
+#nota{border:1.5px solid var(--acento);padding:14px 16px;margin-top:16px}
+#nota:empty{display:none}
+.total{background:var(--oscuro);color:var(--crema);padding:clamp(22px,3vw,34px);margin-top:26px}
+.total .big{font-size:clamp(44px,7vw,68px);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.total p{color:var(--suave)}
+.total a{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:22px;background:var(--crema);color:var(--oscuro);font-weight:600;text-decoration:none;padding:8px 18px;text-align:center}
+.total a:hover{background:#fff}
+.aclara{font-size:15px;color:var(--gris);margin-top:18px}
+li .sg{font-weight:600;color:var(--oscuro)}
+li small a{color:var(--acento);text-decoration:none;font-weight:600;font-size:16px;padding:0 3px;line-height:1}
+.giro{width:44px;height:44px;margin:-9px -8px -9px 0;border:0;border-radius:50%;background:none;color:var(--acento);padding:11px;align-self:start}
+.giro:hover{background:color-mix(in srgb,var(--oscuro) 9%,transparent)}
+.giro svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.falta p{grid-column:2/-1}
+#aclara{scroll-margin:90px}
+.barra{display:none}
+@media(max-width:760px){
+main{grid-template-columns:minmax(0,1fr);padding-bottom:110px}
+.barra{position:fixed;inset:auto 0 0;background:var(--oscuro);color:var(--crema);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,20px);text-decoration:none;border-top:1px solid var(--gris)}
+.barra strong{font:600 23px "Inter Tight",Inter,sans-serif}
+.barra span{text-decoration:underline;text-underline-offset:4px}
+.barra.off{display:none}
+}
+@media(max-width:480px){header svg{width:112px;top:22px}h1{margin-top:74px}.marca span{display:block}li{grid-template-columns:minmax(0,1fr) auto}li div,.falta p{grid-column:1/-1;grid-row:2}}
+</style></head><body>
+<header><div class="in">
+<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M93.3 25A50 50 0 1 0 93.3 75" transform="translate(1.5 1.5) scale(.97)"/></svg>
+<p class="marca">Anita Chantada <span>Gastronomía</span></p>
+<h1>Armá tu semana de viandas gourmet</h1>
+<p class="sub">Contanos cuántos son y qué comen. Te mostramos un menú de lunes a viernes y cuánto cuesta.</p>
+</div></header>
+<main class="in">
+<form id="f">
+<fieldset><legend>¿Cuántas personas comen?</legend>
+<div class="paso"><button type="button" id="menos" aria-label="Una persona menos">−</button><output id="n" aria-live="polite">2</output><button type="button" id="mas" aria-label="Una persona más">+</button></div></fieldset>
+<fieldset><legend>¿Qué plan prefieren?</legend><div class="planes" id="planes"></div></fieldset>
+<fieldset><legend>¿Tienen alguna restricción o preferencia?</legend><p class="ayuda">Podés elegir más de una, o ninguna. Valen para todo el grupo; si alguien necesita algo distinto, contanos por WhatsApp.</p><div id="rest"></div>
+<button type="button" class="link" id="limpiar" aria-label="Borrar restricciones y preferencias">Borrar</button></fieldset>
+</form>
+<section id="menu" aria-label="Tu menú y precio">
+<div class="cab"><h2>Tu menú de ejemplo</h2><button type="button" class="link" id="etiq" aria-pressed="false">Mostrar etiquetas</button></div>
+<p id="para" aria-live="polite"></p>
+<ol id="dias"></ol><p id="nota"></p>
+<div class="total" id="total"><p>Precio por semana</p><div class="big" id="precio"></div><p id="cuenta"></p>
+<a id="wa" href="https://wa.me/5491136435815">Pedir por WhatsApp</a></div>
+<p class="aclara" id="aclara">* Los platos marcados sin gluten están elaborados con ingredientes que no contienen trigo, avena, cebada y centeno y son manipulados con la mayor precaución para evitar contaminación cruzada, pero no se puede asegurar que estén libres de trazas de estos cereales. Para los platos sin alérgenos, del mismo modo, no es posible evitar la contaminación cruzada en la elaboración.</p>
+</section></main>
+<a class="barra" id="barra" href="#menu"><strong id="precio2"></strong><span>Ver menú</span></a>
+<script>
+// Precios y platos de la calculadora. Es la única parte que hace falta tocar para actualizarlos.
+// PLANES: precio por comida por persona.
+const PLANES={ejecutivo:{nombre:'Ejecutivo',precio:26000},premium:{nombre:'Premium',precio:35000}};
+// PLATOS: [nombre, marcas, ingredientes principales, plan (e ejecutivo, p premium)]
+// marcas: G sin gluten, L sin lácteos, E sin huevo, P sin pescado, F sin frutos secos, S sin soja, V vegetariano, A bajo en grasa, H bajo en hidratos
+const PLATOS=[
+["Ensalada de quinoa con huevo soft, hojas verdes, pickles de remolacha y nueces caramelizadas. Dressing de yogur natural", "GPSVAH", ["ensalada", "huevo"], "e"],
+["Ensalada de habas, alubias, arvejas y hojas verdes, aderezada con yogur griego, hierbas frescas y limón", "GEPFSVAH", ["ensalada"], "e"],
+["Tarta de espárragos y ricota con ensalada de hojas verdes, arroz yamaní y pickles de zanahoria", "PFSVA", ["tarta"], "e"],
+["Tarta vegana de brócoli y papa con ensalada de hojas verdes, arroz yamaní y pickles de zanahoria", "LEPFSVA", ["tarta"], "e"],
+["Ensalada caesar con pechuga de pollo, láminas de queso parmesano y croutons integrales", "FSAH", ["ensalada", "pollo"], "e"],
+["Curry suave de pechuga de pollo con vegetales y garbanzos, acompañado de arroz jazmín", "GLEPFS", ["pollo"], "e"],
+["Pastel de calabaza y bondiola braseada", "GLEPFSH", ["bondiola"], "e"],
+["Pastel de calabaza y boniato con lentejas y soja texturizada", "GLEPFVAH", ["lentejas"], "e"],
+["Curry suave con espinacas, boniato y lentejas turcas", "GLEPFSVAH", ["lentejas"], "e"],
+["Hamburguesa de porotos mung y espinaca con mandiocas al horno y salsita criolla", "GLEPFSVAH", ["porotos"], "e"],
+["Hamburguesas de falafel con ensalada de repollos y babaganoush. Salsa a base de tahini y limón", "GLEPFSVAH", ["falafel"], "e"],
+["Humita con huevo soft", "GPFSVA", ["humita"], "e"],
+["Tarta gallega de pescado y pollo", "FSA", ["tarta", "pescado", "pollo"], "e"],
+["Guiso de lentejas con carne", "GLEPFS", ["lentejas", "carne"], "e"],
+["Tacos de pollo adobado con achiote, crema de palta, sour cream, porotos negros refritos y pickles de cebolla morada", "EPFSAH", ["pollo"], "p"],
+["Tacos con tofu adobado, porotos negros refritos, crema de palta y pickles de cebolla morada", "LEPFVAH", ["tofu"], "p"],
+["Lomo de ternera con vegetales asados y chimichurri", "GLEPFSAH", ["carne"], "p"],
+["Muslo de pollo al limón grillado con puré de papas y salsa de hierbas", "GEPFS", ["pollo"], "p"],
+["Ensalada con alubias, cous cous, rúcula, vegetales asados, huevo soft y almendras tostadas. Dressing de labneh con hierbas y limón", "PSVA", ["ensalada", "huevo"], "p"],
+["Lasagna verde", "PFSV", ["lasagna"], "p"],
+["Lasagna tradicional", "PFS", ["lasagna", "carne"], "p"],
+["Milanesa de bife de chorizo napolitana con ensalada verde", "PFS", ["carne"], "p"],
+["Sopa de miso con gyozas de edamame, repollo y jengibre", "LPFVA", ["gyozas"], "p"],
+["Coliflor entero asado con za'atar, garbanzos crocantes, cous cous con hierbas frescas y almendras tostadas", "LEPSV", ["coliflor"], "p"],
+["Lomo strogonoff con champignones acompañado de arroz", "GEPFS", ["carne"], "p"],
+["Croquetas thai de pescado blanco con ensalada y aderezo mayo-kimchi", "LF", ["pescado"], "p"],
+["Cavatelli de ricota con pesto de albahaca", "EPSVA", ["cavatelli"], "p"],
+["Fainá rellena con hongos y huevo soft, zanahorias asadas con gremolata y hummus de arvejas con crackers de semillas", "GLPFSVAH", ["fainá"], "p"],
+["Tofu apanado, arroz yamaní y brócoli salteado con ajo, servido con salsa de miso y sésamo", "LPFVA", ["tofu"], "p"],
+["Risotto de hongos con queso de cabra", "GEPFSV", ["risotto"], "p"],
+["Shakshuka con berenjena asada, labneh y huevo soft", "GPFSVAH", ["huevo"], "p"]
+];
+</script>
+<script>
+{
+const si=l=>p=>p[1].includes(l);
+const REST={
+lacteos:['Sin lácteos','sin lácteos',si('L')],huevo:['Sin huevo','sin huevo',si('E')],pescado:['Sin pescado','sin pescado',si('P')],
+frutos:['Sin frutos secos','sin frutos secos',si('F')],soja:['Sin soja','sin soja',si('S')],
+tacc:['Sin gluten','sin gluten',si('G')],vegetariano:['Vegetariano','vegetariano',si('V')],
+grasa:['Bajo en grasa','bajo en grasa',si('A')],hidratos:['Bajo en hidratos','bajo en hidratos de carbono',si('H')]};
+const ALERG=['tacc','lacteos','huevo','pescado','frutos','soja'];
+const GIRO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4v5h-5M4 20v-5h5M19.4 9A8 8 0 0 0 5.6 6.9L4 9M4.6 15a8 8 0 0 0 13.8 2.1L20 15"/></svg>';
+const DIAS=['Lunes','Martes','Miércoles','Jueves','Viernes'];
+const $=i=>document.getElementById(i), pesos=n=>'$'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+const juntar=a=>a.length>1?a.slice(0,-1).join(', ')+' y '+a.at(-1):a[0]||'';
+let e={n:2,plan:'ejecutivo',r:[],v:Math.floor(Math.random()*6),t:false,m:null,h:{}}; // v: variante del menú, distinta en cada visita; t: etiquetas visibles; m: platos de la semana; h: platos ya descartados en cada día
+
+$('planes').innerHTML=Object.entries(PLANES).map(([k,p])=>`<label class="op"><input type="radio" name="plan" id="p-${k}" value="${k}"><b>${p.nombre}</b><small>${pesos(p.precio)} por comida</small></label>`).join('');
+$('rest').innerHTML=`<div class="chips">${Object.keys(REST).map(k=>`<label class="op"><input type="checkbox" id="r-${k}" value="${k}">${REST[k][0]}</label>`).join('')}</div>`;
+
+// Arma la semana: carne, pollo o pescado en lunes, miércoles y viernes, y vegetariano en martes y jueves,
+// siempre que haya platos aptos. No repite platos y evita repetir ingrediente.
+const SEMANA=[0,1,0,1,0], veg=si('V');
+function armar(ok,v){
+  const pool=ok.map((p,i)=>[p,(i*7+v*11+3)%31]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]), out=[], usos={};
+  while(out.length<5&&pool.length){
+    const ult=out.at(-1)?.[2]||[], quiero=!!SEMANA[out.length];
+    const pts=p=>p[2].reduce((t,b)=>t+(usos[b]||0)*4+(ult.includes(b)?3:0),0)+(veg(p)===quiero?0:100);
+    let m=0; pool.forEach((p,i)=>{if(pts(p)<pts(pool[m]))m=i});
+    const [p]=pool.splice(m,1); p[2].forEach(b=>usos[b]=(usos[b]||0)+1); out.push(p);
+  }
+  return out;
+}
+function elegir(){
+  return armar(aptos(),e.v);
+}
+const aptos=()=>PLATOS.filter(p=>p[3]===e.plan[0]&&e.r.every(k=>REST[k][2](p)));
+const nueva=()=>{e.m=elegir().map(p=>p[0]);e.h={}};
+// Cambia un solo día: busca del mismo tipo (con carne o vegetariano), sin repetir ingrediente ni volver a uno descartado.
+function cambiar(d){
+  const sem=e.m.map(n=>PLATOS.find(p=>p[0]===n)), act=sem[d], libres=aptos().filter(p=>!sem.includes(p));
+  if(!libres.length)return;
+  let h=[...(e.h[d]||[]),act[0]];
+  if(libres.every(p=>h.includes(p[0])))h=[act[0]];
+  const pts=p=>(h.includes(p[0])?1000:0)+(veg(p)===veg(act)?0:100)+sem.reduce((t,q,i)=>i===d?t:t+p[2].filter(b=>q[2].includes(b)).length*(Math.abs(i-d)===1?7:4),0);
+  e.m[d]=libres.reduce((a,b)=>pts(b)<pts(a)?b:a)[0]; e.h[d]=h;
+}
+function ver(){
+  const hay=aptos().length, m=e.m.map(n=>PLATOS.find(p=>p[0]===n)), P=PLANES[e.plan], tot=P.precio*5*e.n, gente=e.n===1?'1 persona':e.n+' personas', rs=e.r.map(k=>REST[k][1]);
+  $('n').textContent=e.n; $('menos').disabled=e.n<=1; $('mas').disabled=e.n>=20;
+  document.querySelectorAll('#f input').forEach(i=>i.checked=i.type==='radio'?i.value===e.plan:e.r.includes(i.value));
+  $('limpiar').style.visibility=e.r.length?'':'hidden'; $('etiq').textContent=e.t?'Ocultar etiquetas':'Mostrar etiquetas'; $('etiq').setAttribute('aria-pressed',e.t);
+  $('para').textContent=`Para ${gente}, plan ${P.nombre}${rs.length?': '+juntar(rs):', sin restricciones ni preferencias'}.`;
+  $('dias').innerHTML=DIAS.map((d,i)=>{const p=m[i];
+    if(!p)return `<li class="falta"><b>${d}</b><p>Plato a medida, lo definimos juntos</p></li>`;
+    const sin=ALERG.filter(k=>k==='tacc'||k==='lacteos'||e.r.includes(k)).filter(k=>REST[k][2](p)).map(k=>`<span${k==='tacc'?' class="sg"':''}>${REST[k][0]}<a href="#aclara" aria-label="Ver aclaración">*</a></span>`);
+    if(veg(p))sin.push('Vegetariano');
+    return `<li><b>${d}</b><div><p>${p[0]}</p>${e.t&&sin.length?`<small>${sin.join(' · ')}</small>`:''}</div>${hay>5?`<button type="button" class="giro" id="c-${i}" data-d="${i}" aria-label="Cambiar el plato del ${d.toLowerCase()}" title="Cambiar plato">${GIRO}</button>`:''}</li>`}).join('');
+  $('nota').textContent=hay>=5?'':(hay?`Con esta combinación tenemos ${hay} ${hay===1?'plato':'platos'} en la carta. El resto de la semana lo armamos a medida.`:'Con esta combinación armamos toda la semana a medida. Escribinos y lo vemos.')+' El precio final se confirma por WhatsApp.';
+  $('precio').textContent=$('precio2').textContent=pesos(tot);
+  $('cuenta').textContent=`${gente} × 5 comidas × ${pesos(P.precio)}. Una comida por día, de lunes a viernes.`;
+  const t=`Hola Anita, quiero consultar por las viandas.\nPersonas: ${e.n}\nPlan: ${P.nombre}\nRestricciones o preferencias: ${rs.length?juntar(rs):'ninguna'}\nMenú de ejemplo:\n${DIAS.map((d,i)=>`${d}: ${m[i]?m[i][0]:'a medida'}`).join('\n')}\nPrecio por semana: ${pesos(tot)}`;
+  $('wa').href='https://wa.me/5491136435815?text='+encodeURIComponent(t);
+}
+$('f').addEventListener('submit',x=>x.preventDefault());
+$('f').addEventListener('change',({target:t})=>{if(t.type==='radio')e.plan=t.value;else e.r=t.checked?Object.keys(REST).filter(k=>k===t.value||e.r.includes(k)):e.r.filter(k=>k!==t.value);nueva();ver()});
+$('menos').onclick=()=>{e.n=Math.max(1,e.n-1);ver()}; $('mas').onclick=()=>{e.n=Math.min(20,e.n+1);ver()};
+$('dias').addEventListener('click',x=>{const d=x.target.closest('[data-d]')?.dataset.d;if(d){cambiar(+d);ver();$('c-'+d)?.focus()}});
+$('limpiar').onclick=()=>{e.r=[];nueva();ver()}; $('etiq').onclick=()=>{e.t=!e.t;ver()};
+new IntersectionObserver(([x])=>$('barra').classList.toggle('off',x.isIntersecting||x.boundingClientRect.top<0)).observe($('total'));
+nueva(); ver();
+}
+</script></body></html>
